@@ -1,0 +1,97 @@
+.market-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  pointer-events: auto;
+}
+
+.market-card {
+  width: 500px;
+  max-width: 90%;
+  padding: 30px;
+  border-radius: 16px;
+  color: white;
+}
+
+.market-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.market-header h2 {
+  font-size: 1.5rem;
+  color: var(--primary);
+}
+
+.btn-close {
+  background: none;
+  border: none;
+  color: white;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+.market-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.market-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(0,0,0,0.3);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.stock-info {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.stock-name {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.stock-shares {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+}
+
+.stock-price-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  margin-right: 20px;
+  flex: 1;
+}
+
+.stock-price {
+  font-weight: bold;
+  font-size: 1.1rem;
+}
+
+.stock-change {
+  font-size: 0.9rem;
+}
+
+.text-green { color: var(--color-cash); }
+.text-red { color: var(--color-health); }
+
+.btn-buy {
+  padding: 8px 16px;
+  font-size: 0.9rem;
+}

@@ -1,0 +1,51 @@
+.notification-feed {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column-reverse; /* Newest at bottom */
+  gap: 10px;
+  z-index: 150;
+}
+
+.notification-card {
+  background: rgba(15, 23, 42, 0.6);
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  padding: 12px 16px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: white;
+  width: 320px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+  animation: popIn 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+@keyframes popIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.notif-icon {
+  font-size: 1.2rem;
+}
+
+.type-success .notif-icon { color: #10b981; }
+.type-warning .notif-icon { color: #eab308; }
+.type-danger .notif-icon { color: #ef4444; }
+.type-info .notif-icon { color: #3b82f6; }
+
+.notif-text {
+  font-size: 0.9rem;
+  font-weight: 500;
+  line-height: 1.3;
+}

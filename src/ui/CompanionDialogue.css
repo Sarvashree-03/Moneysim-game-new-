@@ -1,0 +1,96 @@
+.companion-dialogue-container {
+  position: absolute;
+  bottom: 20px;
+  right: 20px;
+  width: 400px;
+  display: flex;
+  align-items: flex-end;
+  gap: 15px;
+  animation: slideUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  z-index: 1000;
+  pointer-events: none;
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(100px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.companion-avatar {
+  width: 80px;
+  height: 80px;
+  background-color: rgba(20, 25, 40, 0.9);
+  border: 2px solid #4a90e2;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.5);
+  flex-shrink: 0;
+}
+
+.companion-avatar img {
+  width: 150%;
+  height: 150%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.companion-bubble {
+  background: rgba(20, 25, 40, 0.95);
+  border-left: 4px solid #4a90e2;
+  border-radius: 12px;
+  border-bottom-right-radius: 0;
+  padding: 15px 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+  position: relative;
+  backdrop-filter: blur(10px);
+}
+
+.companion-bubble::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  right: -10px;
+  width: 0;
+  height: 0;
+  border-top: 15px solid transparent;
+  border-left: 15px solid rgba(20, 25, 40, 0.95);
+  border-bottom: 0 solid transparent;
+}
+
+.companion-name {
+  color: #4a90e2;
+  font-size: 0.85rem;
+  font-weight: 700;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.companion-text {
+  color: #ffffff;
+  font-size: 1rem;
+  line-height: 1.4;
+  font-weight: 500;
+}
+
+/* Emotions */
+.emotion-happy .companion-avatar { border-color: #2ecc71; }
+.emotion-happy .companion-bubble { border-left-color: #2ecc71; }
+.emotion-happy .companion-name { color: #2ecc71; }
+
+.emotion-worry .companion-avatar { border-color: #f1c40f; }
+.emotion-worry .companion-bubble { border-left-color: #f1c40f; }
+.emotion-worry .companion-name { color: #f1c40f; }
+
+.emotion-angry .companion-avatar { border-color: #e74c3c; }
+.emotion-angry .companion-bubble { border-left-color: #e74c3c; }
+.emotion-angry .companion-name { color: #e74c3c; }
